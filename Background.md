@@ -1,0 +1,1 @@
+Cells is a one player browser game. The goal of the game is to eat smaller bacteria in order to grow to be the largest bacteria in the dish. Users control one bacteria; running into a smaller bacteria will make the user grow and running into a larger bacteria will end the game.
