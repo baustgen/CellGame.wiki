@@ -1,4 +1,4 @@
-There are some additional features that could be added in the near future:
+Here some additional features that can be added in the future:
 
 - [ ] Add local high scores (stored in browser cookies)
 - [ ] Add difficulties
