@@ -3,7 +3,7 @@
 * Successfully bundle with Webpack
 * Learn enough EaselJS to render an object to the HTML5 canvas element
 
-**Day 2**: First, Build out Bacteria and User objects. 
+**Day 2**: First, Build out Bacteria and User objects. Goals for the day:
 
 * Complete the bacteria.js and user.js scripts (constructor, update functions)
 
